@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: SharePointPrereq
+// DscConfig.Common YAML Reference: SharePointPrereq
 // ============================================
 
 :YmlCategory: SharePointPrereq
@@ -14,7 +14,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/SharePointPrereq
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/SharePointPrereq
 | DSC Resource   | - https://github.com/dsccommunity/StorageDsc[StorageDSC]
                    - https://github.com/dsccommunity/SharePointDsc[SharePointDsc]
 | Documentation  | - https://github.com/dsccommunity/StorageDsc/wiki/MountImage[MountImage]

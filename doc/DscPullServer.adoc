@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: DscPullServer
+// DscConfig.Common YAML Reference: DscPullServer
 // =========================================
 
 :YmlCategory: DscPullServer
@@ -15,7 +15,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/DscPullServer
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/DscPullServer
 | DSC Resource   | https://github.com/dsccommunity/xPSDesiredStateConfiguration[xPSDesiredStateConfiguration], https://docs.microsoft.com/en-us/powershell/module/psdesiredstateconfiguration/?view=powershell-7[PSDesiredStateConfiguration]
 | Documentation  | https://github.com/dsccommunity/xPSDesiredStateConfiguration#xdscwebservice[xDscWebService]
 |===

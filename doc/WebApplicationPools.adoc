@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: WebApplicationPools
+// DscConfig.Common YAML Reference: WebApplicationPools
 // ===============================================
 
 :YmlCategory: WebApplicationPools
@@ -14,7 +14,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/WebApplicationPools
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/WebApplicationPools
 | DSC Resource   | https://github.com/dsccommunity/xWebAdministration[xWebAdministration]
 | Documentation  | https://github.com/dsccommunity/xWebAdministration#xwebapppool[xwebapppool]
 |===

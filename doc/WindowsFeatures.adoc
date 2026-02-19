@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: WindowsFeatures
+// DscConfig.Common YAML Reference: WindowsFeatures
 // ===========================================
 
 :YmlCategory: WindowsFeatures
@@ -17,7 +17,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/WindowsOptionalFeatures
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/WindowsOptionalFeatures
 | DSC Resource   | https://github.com/dsccommunity/xPSDesiredStateConfiguration[xPSDesiredStateConfiguration]
 | Documentation  | {ref_xpsdesiredstateconfiguration_xwindowsfeature}
 |===

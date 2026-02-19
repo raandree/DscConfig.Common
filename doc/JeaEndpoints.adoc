@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: JeaEndpoints
+// DscConfig.Common YAML Reference: JeaEndpoints
 // ========================================
 
 :YmlCategory: JeaEndpoints
@@ -14,7 +14,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/JeaEndpoints
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/JeaEndpoints
 | DSC Resource   | https://github.com/dsccommunity/JeaDsc[JeaDsc]
 | Documentation  | https://github.com/dsccommunity/JeaDsc/wiki/JeaSessionConfiguration[JeaSessionConfiguration]
 |===

@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: AddsDomainController
+// DscConfig.Common YAML Reference: AddsDomainController
 // ================================================
 
 :YmlCategory: AddsDomainController
@@ -14,7 +14,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/AddsDomainController
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/AddsDomainController
 | DSC Resource   | https://github.com/dsccommunity/ActiveDirectoryDsc[ActiveDirectoryDsc]
 | Documentation  | https://github.com/dsccommunity/ActiveDirectoryDsc/wiki/ADDomainController[AddsDomainController]
 |===

@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: Bitlocker
+// DscConfig.Common YAML Reference: Bitlocker
 // =====================================
 
 :YmlCategory: Bitlocker
@@ -14,7 +14,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/Bitlocker
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/Bitlocker
 | DSC Resource   | https://github.com/dsccommunity/xBitlocker[xBitlocker]
 | Documentation  | https://github.com/dsccommunity/xBitlocker#resources[xBLTpm, xBLBitlocker, xBLAutoBitlocker]
 |===

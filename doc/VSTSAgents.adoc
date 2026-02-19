@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: VSTSAgents
+// DscConfig.Common YAML Reference: VSTSAgents
 // ======================================
 
 :YmlCategory: VSTSAgents
@@ -14,10 +14,10 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/VSTSAgents
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/VSTSAgents
 | DSC Resource   | https://github.com/microsoft/VSTSAgent.PowerShell[VSTSAgent]
 | Documentation  | https://github.com/microsoft/VSTSAgent.PowerShell/tree/develop/VSTSAgent/DSCResources/xVSTSAgent[xVSTSAgent]
-                   
+
 |===
 
 

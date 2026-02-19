@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: SqlRoles
+// DscConfig.Common YAML Reference: SqlRoles
 // ====================================
 
 :YmlCategory: SqlRoles
@@ -25,11 +25,11 @@ This is done to keep the DSC resource from throwing an error since SQL Server do
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/SqlRoles
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/SqlRoles
 | DSC Resource   | https://github.com/dsccommunity/SqlServerDsc[SqlServerDsc]
 | Documentation  | - {ref_sqlserverdsc_wiki}
                    - {ref_sqlserverdsc_sqlrole}
-                   
+
 |===
 
 

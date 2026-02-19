@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: SqlPermissions
+// DscConfig.Common YAML Reference: SqlPermissions
 // ==========================================
 
 :YmlCategory: SqlPermissions
@@ -25,11 +25,11 @@ When revoking permission with PermissionState `GrantWithGrant`, both the grantee
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/SqlPermissions
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/SqlPermissions
 | DSC Resource   | https://github.com/dsccommunity/SqlServerDsc[SqlServerDsc]
 | Documentation  | - {ref_sqlserverdsc_wiki}
                    - {ref_sqlserverdsc_sqlpermission}
-                   
+
 |===
 
 

@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: SharePointCacheAccounts
+// DscConfig.Common YAML Reference: SharePointCacheAccounts
 // ===================================================
 
 :YmlCategory: SharePointCacheAccounts
@@ -14,10 +14,10 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/SharePointCacheAccounts
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/SharePointCacheAccounts
 | DSC Resource   | https://github.com/dsccommunity/SharePointDsc[SharePointDsc]
 | Documentation  | https://github.com/dsccommunity/SharePointDsc/tree/master/SharePointDsc/DSCResources/MSFT_SPCacheAccounts[SPCacheAccounts]
-                   
+
 |===
 
 

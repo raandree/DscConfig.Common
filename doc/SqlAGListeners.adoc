@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: SqlAGListeners
+// DscConfig.Common YAML Reference: SqlAGListeners
 // ==========================================
 
 :YmlCategory: SqlAGListeners
@@ -19,11 +19,11 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/SqlAGListeners
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/SqlAGListeners
 | DSC Resource   | https://github.com/dsccommunity/SqlServerDsc[SqlServerDsc]
 | Documentation  | - {ref_sqlserverdsc_wiki}
                    - {ref_sqlserverdsc_sqlaglistener}
-                   
+
 |===
 
 
@@ -97,7 +97,7 @@ This name will be used as the Virtual Computer Object (VCO).
 |
 
 | IpAddress
-| 
+|
 | Stringp[]
 | The IP address used for the availability group listener, in the format `192.168.10.45/255.255.252.0`.
 
@@ -106,13 +106,13 @@ Must be valid in the cluster-allowed IP range.
 |
 
 | Port
-| 
+|
 | UInt16
 | The port used for the availability group listener.
-| 
+|
 
 | DHCP
-| 
+|
 | Bool
 | If DHCP should be used for the availability group listener instead of static IP address.
 | - True

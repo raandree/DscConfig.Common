@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: FileContents
+// DscConfig.Common YAML Reference: FileContents
 // ========================================
 
 :YmlCategory: FileContents
@@ -21,7 +21,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/FileContents
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/FileContents
 | DSC Resource   | {ref_FileContentDsc}
 | Documentation  | - {ref_FileContentDsc_IniSettingsFile}
                    - {ref_FileContentDsc_KeyValuePairFile}

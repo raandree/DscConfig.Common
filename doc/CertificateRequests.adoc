@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: CertificateRequests
+// DscConfig.Common YAML Reference: CertificateRequests
 // ===============================================
 
 :YmlCategory: CertificateRequests
@@ -14,7 +14,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/CertificateRequests
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/CertificateRequests
 | DSC Resource   | https://github.com/dsccommunity/CertificateDsc[CertificateDsc]
 | Documentation  | https://github.com/dsccommunity/CertificateDsc/wiki/CertReq[CertReq]
 |===

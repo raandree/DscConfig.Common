@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: WebConfigProperties
+// DscConfig.Common YAML Reference: WebConfigProperties
 // ===============================================
 
 :YmlCategory: WebConfigProperties
@@ -14,10 +14,10 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/WebConfigProperties
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/WebConfigProperties
 | DSC Resource   | https://github.com/dsccommunity/xWebAdministration[xWebAdministration]
 | Documentation  | https://github.com/dsccommunity/WebAdministrationDsc/wiki/xWebConfigProperty[xWebConfigProperty]
-                   
+
 |===
 
 
@@ -52,7 +52,7 @@
 | WebsitePath
 | Key
 | String
-| Path to website location (IIS or WebAdministration format).	
+| Path to website location (IIS or WebAdministration format).
 |
 
 | Filter

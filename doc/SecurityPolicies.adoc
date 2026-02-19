@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: SecurityPolicies
+// DscConfig.Common YAML Reference: SecurityPolicies
 // ============================================
 
 :YmlCategory: SecurityPolicies
@@ -22,7 +22,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/SecurityPolicies
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/SecurityPolicies
 | DSC Resource   | {ref_SecurityPolicyDsc}
 | Documentation  | - {ref_SecurityPolicyDsc_AccountPolicy}
                    - {ref_SecurityPolicyDsc_SecurityOption}
@@ -114,7 +114,7 @@
   This could be anything as long as it is unique.
 |
 
-| Name of the security option to be edited. 
+| Name of the security option to be edited.
   The possible values are listed in column `Allowed Values`.
 |
 | String[]

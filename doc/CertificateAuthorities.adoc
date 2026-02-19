@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: CertificateAuthorities
+// DscConfig.Common YAML Reference: CertificateAuthorities
 // ==================================================
 
 :YmlCategory: CertificateAuthorities
@@ -14,7 +14,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/CertificateAuthorities
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/CertificateAuthorities
 | DSC Resource   | https://github.com/dsccommunity/ActiveDirectoryCSDsc[ActiveDirectoryCSDsc]
 | Documentation  | https://github.com/dsccommunity/ActiveDirectoryCSDsc/wiki/AdcsCertificationAuthority[AdcsCertificationAuthority]
 |===
@@ -55,7 +55,7 @@
 |
 
 | Ensure
-| 
+|
 | String
 | Specifies whether the Certificate Authority should be installed or uninstalled.
 | - *Present* (default)
@@ -119,7 +119,7 @@
 | KeyContainerName
 |
 | String
-| Specifies the name of an existing private key container.	
+| Specifies the name of an existing private key container.
 |
 
 | KeyLength

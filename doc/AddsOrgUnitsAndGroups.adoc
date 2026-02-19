@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: AddsOrgUnitsAndGroups
+// DscConfig.Common YAML Reference: AddsOrgUnitsAndGroups
 // =================================================
 
 :YmlCategory: AddsOrgUnitsAndGroups
@@ -14,7 +14,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/AddsOrgUnitsAndGroups
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/AddsOrgUnitsAndGroups
 | DSC Resource   | https://github.com/dsccommunity/ActiveDirectoryDsc[ActiveDirectoryDsc]
 | Documentation  | https://github.com/dsccommunity/ActiveDirectoryDsc/wiki/ADGroup[ADGroup],
                    https://github.com/dsccommunity/ActiveDirectoryDsc/wiki/ADOrganizationalUnit[ADOrganizationalUnit]

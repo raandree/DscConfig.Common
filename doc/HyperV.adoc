@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: HyperV
+// DscConfig.Common YAML Reference: HyperV
 // ==================================
 
 :YmlCategory: HyperV
@@ -18,7 +18,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/HyperV
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/HyperV
 | DSC Resource   | https://github.com/dsccommunity/HyperVDsc
 | Documentation  | {ref_HyperVDsc}
 |===

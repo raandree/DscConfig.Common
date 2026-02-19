@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: SqlLogins
+// DscConfig.Common YAML Reference: SqlLogins
 // =====================================
 
 :YmlCategory: SqlLogins
@@ -19,11 +19,11 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/SqlLogins
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/SqlLogins
 | DSC Resource   | https://github.com/dsccommunity/SqlServerDsc[SqlServerDsc]
 | Documentation  | - {ref_sqlserverdsc_wiki}
                    - {ref_sqlserverdsc_sqllogin}
-                   
+
 |===
 
 
@@ -118,17 +118,17 @@ Only applies to SQL Logins.
 |
 
 | LoginMustChangePassword
-| 
+|
 | Bool
 | Specifies if the login is required to have its password change on the next login.
 
-Only applies to SQL Logins. 
+Only applies to SQL Logins.
 This cannot be updated on a pre-existing SQL Login and any attempt to do this will throw an exception.
 | - *True* (default)
   - False
 
 | LoginPasswordExpirationEnabled
-| 
+|
 | Bool
 | Specifies if the login password is required to expire in accordance to the operating system security policy.
 
@@ -137,7 +137,7 @@ Only applies to SQL Logins.
   - False
 
 | LoginPasswordPolicyEnforced
-| 
+|
 | Bool
 | Specifies if the login password is required to conform to the password policy specified in the system security policy.
 
@@ -146,17 +146,17 @@ Only applies to SQL Logins.
   - False
 
 | Disabled
-| 
+|
 | Bool
 | Specifies if the login is disabled.
 | - True
   - *False* (default)
 
 | DefaultDatabase
-| 
+|
 | String
 | Specifies the default database name.
-| 
+|
 
 |===
 

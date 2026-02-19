@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: DhcpServerOptions
+// DscConfig.Common YAML Reference: DhcpServerOptions
 // =============================================
 
 :YmlCategory: DhcpServerOptions
@@ -14,7 +14,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/DhcpScopeOptions
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/DhcpScopeOptions
 | DSC Resource   | https://github.com/dsccommunity/DhcpServerDsc[DhcpServerDsc]
 | Documentation  | https://github.com/dsccommunity/DhcpServerDsc/wiki/DhcpServerOptionValue[DhcpServerOptionValue]
 |===

@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: SwitchLcmMode
+// DscConfig.Common YAML Reference: SwitchLcmMode
 // =========================================
 
 :YmlCategory: SwitchLcmMode
@@ -16,7 +16,7 @@ The `{YmlCategory}` resource shall be the last step in the DSC configuration oth
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | \https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/SwitchToPullMode
+| Source         | \https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/SwitchToPullMode
 | DSC Resource   |
 | Documentation  |
 |===
@@ -34,11 +34,11 @@ The `{YmlCategory}` resource shall be the last step in the DSC configuration oth
 | SourceMetaMofDir
 | Mandatory
 | String
-| Folder with the MetaMOF files 
+| Folder with the MetaMOF files
 |
 
 | ConfigurationName
-| 
+|
 | String
 | Name of the new configuration
 

@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: Network
+// DscConfig.Common YAML Reference: Network
 // ===================================
 
 :YmlCategory: Network
@@ -14,7 +14,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/Network
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/Network
 | DSC Resource   | https://github.com/dsccommunity/xPSDesiredStateConfiguration[xPSDesiredStateConfiguration], https://github.com/dsccommunity/NetworkingDsc[NetworkingDsc]
 | Documentation  | https://github.com/dsccommunity/NetworkingDsc/wiki/NetIPInterface[NlMtu]
 |===

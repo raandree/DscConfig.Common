@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: DnsServerSettings
+// DscConfig.Common YAML Reference: DnsServerSettings
 // =============================================
 
 :YmlCategory: DnsServerSettings
@@ -19,7 +19,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/DnsServerSettings
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/DnsServerSettings
 | DSC Resource   | https://github.com/dsccommunity/DnsServerDsc[DnsServerDsc]
 | Documentation  | {ref_dnsServerSetting}
 |===
@@ -67,7 +67,7 @@ See the specification of {ref_dnsServerSetting} to get a more detailed descripti
   - False
 
 | AutoConfigFileZones
-| 
+|
 | Uint32
 | Indicates which standard primary zones that are authoritative for the name of the DNS Server must be updated when the name server changes.
 |
@@ -302,7 +302,7 @@ See the specification of {ref_dnsServerSetting} to get a more detailed descripti
 |
 
 |===
-    
+
 
 .Example
 [source, yaml]

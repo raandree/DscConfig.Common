@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: AddsProtectFromAccidentalDeletion
+// DscConfig.Common YAML Reference: AddsProtectFromAccidentalDeletion
 // =============================================================
 
 :YmlCategory: AddsProtectFromAccidentalDeletion
@@ -14,7 +14,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/AddsProtectFromAccidentalDeletion
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/AddsProtectFromAccidentalDeletion
 | DSC Resource   | N/A
 | Documentation  | - https://docs.microsoft.com/en-us/powershell/module/activedirectory/set-adobject?view=windowsserver2019-ps[Set-ADObject]
                    - https://docs.microsoft.com/en-us/powershell/module/activedirectory/get-adobject?view=windowsserver2019-ps[Get-ADObject]

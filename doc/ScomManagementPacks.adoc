@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: ScomManagementPacks
+// DscConfig.Common YAML Reference: ScomManagementPacks
 // ===============================================
 
 :YmlCategory: ScomManagementPacks
@@ -14,10 +14,10 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/ScomManagementPacks
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/ScomManagementPacks
 | DSC Resource   | https://github.com/nyanhp/cScom[cScom]
 | Documentation  | https://github.com/nyanhp/cScom/blob/main/cScom/resources/JHP_ScomManagementPack.ps1[ScomManagementPack]
-                   
+
 |===
 
 

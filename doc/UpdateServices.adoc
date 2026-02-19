@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: UpdateServices
+// DscConfig.Common YAML Reference: UpdateServices
 // ==========================================
 
 :YmlCategory: UpdateServices
@@ -14,7 +14,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/UpdateServices
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/UpdateServices
 | DSC Resource   | https://github.com/dsccommunity/UpdateServicesDsc[UpdateServicesDsc]
 | Documentation  | -https://github.com/dsccommunity/UpdateServicesDsc#details[UpdateServicesServer]
                    -https://github.com/dsccommunity/UpdateServicesDsc#details[UpdateServicesCleanup]
@@ -32,19 +32,19 @@
 | Allowed Values
 
 | [[dscyml_updateservices_server, {YmlCategory}/Server]]<<dscyml_updateservices_server_details, Server>>
-| 
+|
 | Hashtable
 | DSC resource to initialize and configure WSUS Server.
 |
 
 | [[dscyml_updateservices_cleanup, {YmlCategory}/Cleanup]]<<dscyml_updateservices_cleanup_details, Cleanup>>
-| 
+|
 | Hashtable
 | DSC resource to manage WSUS Cleanup task.
 |
 
 | [[dscyml_updateservices_approvalrules, {YmlCategory}/ApprovalRules]]<<dscyml_updateservices_approvalrules_details, ApprovalRules>>
-| 
+|
 | Hashtable
 | DSC resource to manage WSUS Approval Rules.
 |
@@ -83,7 +83,7 @@
 
 | ContentDir
 |
-| String 
+| String
 | Folder for WSUS update files.
 
 If specified the resource ensures that the path exists.
@@ -98,7 +98,7 @@ If specified the resource ensures that the path exists.
 
 | UpstreamServerName
 |
-| String 
+| String
 | Upstream WSUS server, omit for Microsoft Update.
 |
 
@@ -205,7 +205,7 @@ If specified the resource ensures that the path exists.
 | Force a reboot before setup of update services server.
 
 Only one reboot after first start of a DSC configuration is supported. +
-To re-enable the system reboot feature the registry key value `RebootBefore_UpdateServices_Server` at `HKLM:\SOFTWARE\DSC Community\CommonTasks\RebootRequests` must be deleted.
+To re-enable the system reboot feature the registry key value `RebootBefore_UpdateServices_Server` at `HKLM:\SOFTWARE\DSC Community\DscConfig.Common\RebootRequests` must be deleted.
 | - *False* (default)
   - True
 

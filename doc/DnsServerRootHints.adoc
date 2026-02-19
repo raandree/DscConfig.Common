@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: DnsServerRootHints
+// DscConfig.Common YAML Reference: DnsServerRootHints
 // ==============================================
 
 :YmlCategory: DnsServerRootHints
@@ -15,7 +15,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/DnsServerRootHints
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/DnsServerRootHints
 | DSC Resource   | https://github.com/dsccommunity/DnsServerDsc[DnsServerDsc]
 | Documentation  | https://github.com/dsccommunity/DnsServerDsc/wiki/DnsServerRootHint[DnsServerRootHint]
 |===
@@ -35,7 +35,7 @@
 | Hashtable[]
 | Set of root hints.
 
-- Each hashtable defines a name server. 
+- Each hashtable defines a name server.
 - Key and value must be strings.
 |
 

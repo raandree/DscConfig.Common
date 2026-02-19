@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: WebVirtualDirectories
+// DscConfig.Common YAML Reference: WebVirtualDirectories
 // =================================================
 
 :YmlCategory: WebVirtualDirectories
@@ -14,7 +14,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/WebVirtualDirectories
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/WebVirtualDirectories
 | DSC Resource   | https://github.com/dsccommunity/xWebAdministration[xWebAdministration]
 | Documentation  | https://github.com/dsccommunity/xWebAdministration#xwebvirtualdirectory[xwebvirtualdirectory]
 |===

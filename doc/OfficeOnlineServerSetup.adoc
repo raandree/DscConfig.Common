@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: OfficeOnlineServerSetup
+// DscConfig.Common YAML Reference: OfficeOnlineServerSetup
 // ===================================================
 
 :YmlCategory: OfficeOnlineServerSetup
@@ -14,7 +14,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/OfficeOnlineServerSetup
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/OfficeOnlineServerSetup
 | DSC Resource   | https://github.com/dsccommunity/OfficeOnlineServerDsc[OfficeOnlineServerDsc]
 | Documentation  | - https://github.com/dsccommunity/OfficeOnlineServerDsc/wiki/OfficeOnlineServerInstall[OfficeOnlineServerInstall]
                    - https://github.com/dsccommunity/OfficeOnlineServerDsc/wiki/OfficeOnlineServerInstallLanguagePack[OfficeOnlineServerInstallLanguagePack]

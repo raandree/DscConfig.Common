@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: CertificateExports
+// DscConfig.Common YAML Reference: CertificateExports
 // ==============================================
 
 :YmlCategory: CertificateExports
@@ -14,7 +14,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/CertificateExports
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/CertificateExports
 | DSC Resource   | https://github.com/dsccommunity/CertificateDsc[CertificateDsc]
 | Documentation  | https://github.com/dsccommunity/CertificateDsc/wiki/CertificateExport[CertificateExport]
 |===

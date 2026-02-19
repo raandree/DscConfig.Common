@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: EnvironmentVariables
+// DscConfig.Common YAML Reference: EnvironmentVariables
 // ================================================
 
 :YmlCategory: EnvironmentVariables
@@ -14,7 +14,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/EnvironmentVariables
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/EnvironmentVariables
 | DSC Resource   | https://github.com/dsccommunity/xPSDesiredStateConfiguration[xPSDesiredStateConfiguration]
 | Documentation  | https://github.com/dsccommunity/xPSDesiredStateConfiguration#resources[xEnvironment]
 |===
@@ -57,7 +57,7 @@
 | Value
 |
 | String
-| The desired value for the environment variable. 
+| The desired value for the environment variable.
 
 The default value is an empty string which either indicates that the variable should be removed entirely or that the value does not matter when testing its existence.
 Multiple entries can be entered and separated by semicolons.

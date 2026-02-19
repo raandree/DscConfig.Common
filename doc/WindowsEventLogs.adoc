@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: WindowsEventLogs
+// DscConfig.Common YAML Reference: WindowsEventLogs
 // ============================================
 
 :YmlCategory: WindowsEventLogs
@@ -18,7 +18,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/WindowsEventLogs
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/WindowsEventLogs
 | DSC Resource   | https://github.com/dsccommunity/ComputerManagementDsc[ComputerManagementDsc]
 | Documentation  | {ref_WindowsEventLogs}
 |===
@@ -66,7 +66,7 @@
   - False
 
 | MaximumSizeInBytes
-| 
+|
 | System.Int64
 | Specifies the given maximum size in bytes for a specified Windows Event Log
 | >= 1028KB

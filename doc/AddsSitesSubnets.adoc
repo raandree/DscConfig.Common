@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: AddsSitesSubnets
+// DscConfig.Common YAML Reference: AddsSitesSubnets
 // ============================================
 
 :YmlCategory: AddsSitesSubnets
@@ -14,7 +14,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/AddsSitesSubnets
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/AddsSitesSubnets
 | DSC Resource   | - https://docs.microsoft.com/en-us/powershell/module/psdesiredstateconfiguration[PSDesieredStateConfiguration]
                    - https://github.com/dsccommunity/ActiveDirectoryDsc[ActiveDirectoryDsc]
 | Documentation  | - https://github.com/dsccommunity/ActiveDirectoryDsc/wiki/ADReplicationSite[ADReplicationSite]

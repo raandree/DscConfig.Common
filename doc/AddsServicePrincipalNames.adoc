@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: AddsServicePrincipalNames
+// DscConfig.Common YAML Reference: AddsServicePrincipalNames
 // ======================================
 
 :YmlCategory: AddsServicePrincipalNames
@@ -18,7 +18,7 @@ This allows a client application to request that the service authenticate an acc
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/AddsServicePrincipalNames
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/AddsServicePrincipalNames
 | DSC Resource   | https://github.com/dsccommunity/ActiveDirectoryDsc[ActiveDirectoryDsc]
 | Documentation  | https://github.com/dsccommunity/ActiveDirectoryDsc/wiki/ADServicePrincipalName[ADServicePrincipalName]
 |===
@@ -67,7 +67,7 @@ If `Ensure` is set to `Present`, a value must be specified.
 | Default: ''
 
 | Ensure
-| 
+|
 | String
 | Specifies if the service principal name should be added or removed.
 | - *Present* (default)

@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: WebBrowser
+// DscConfig.Common YAML Reference: WebBrowser
 // ======================================
 
 :YmlCategory: WebBrowser
@@ -14,7 +14,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/WebBrowser
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/WebBrowser
 | DSC Resource   | https://github.com/dsccommunity/GPRegistryPolicyDsc[GPRegistryPolicyDsc]
 | Documentation  | https://github.com/dsccommunity/GPRegistryPolicyDsc#RegistryPolicyFile[RegistryPolicyFile],
                    https://github.com/dsccommunity/GPRegistryPolicyDsc#RefreshRegistryPolicy[RefreshRegistryPolicy]

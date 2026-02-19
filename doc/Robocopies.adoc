@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: Robocopies
+// DscConfig.Common YAML Reference: Robocopies
 // ======================================
 
 :YmlCategory: Robocopies
@@ -14,7 +14,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/Robocopies
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/Robocopies
 | DSC Resource   | https://github.com/dsccommunity/xRobocopy[xRobocopy]
 | Documentation  | https://github.com/dsccommunity/xRobocopy#details[xRobocopy]
 |===

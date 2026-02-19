@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: WebApplications
+// DscConfig.Common YAML Reference: WebApplications
 // ===========================================
 
 :YmlCategory: WebApplications
@@ -14,7 +14,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/WebApplications
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/WebApplications
 | DSC Resource   | https://github.com/dsccommunity/xWebAdministration[xWebAdministration]
 | Documentation  | https://github.com/dsccommunity/xWebAdministration#xwebapplication[xwebapplication]
 |===

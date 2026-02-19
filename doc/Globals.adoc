@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: Globals
+// DscConfig.Common YAML Reference: Globals
 // ===================================
 
 :YmlCategory: Globals
@@ -49,14 +49,14 @@ They must be placed in the `AllNodes` section and are part of the Configuration 
 |
 
 | PsDscAllowPlainTextPassword
-| 
+|
 | Boolean
 | DSC configurations containing a credential without encryption will generate an error message about plain text passwords.
   To suppress these error and warning messages use this DSC configuration data keyword.
 | Default: $false
 
 | PsDscAllowDomainUser
-| 
+|
 | Boolean
 | DSC configurations containing domain credentials will generate an error message.
   To suppress these error and warning messages use this DSC configuration data keyword.

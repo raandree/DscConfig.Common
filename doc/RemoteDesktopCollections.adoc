@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: RemoteDesktopCollections
+// DscConfig.Common YAML Reference: RemoteDesktopCollections
 // ====================================================
 
 :YmlCategory: RemoteDesktopCollections
@@ -14,7 +14,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/RemoteDesktopCollections
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/RemoteDesktopCollections
 | DSC Resource   | https://github.com/dsccommunity/xRemoteDesktopSessionHost[xRemoteDesktopSessionHost]
 | Documentation  | - https://github.com/dsccommunity/xRemoteDesktopSessionHost/tree/master/source/DSCResources/MSFT_xRDSessionCollection[xRDSessionCollection]
                    - https://github.com/dsccommunity/xRemoteDesktopSessionHost/tree/master/source/DSCResources/MSFT_xRDSessionCollectionConfiguration[xRDSessionCollectionConfiguration]

@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: SharePointSetup
+// DscConfig.Common YAML Reference: SharePointSetup
 // ===========================================
 
 :YmlCategory: SharePointSetup
@@ -14,7 +14,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/SharePointSetup
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/SharePointSetup
 | DSC Resource   | https://github.com/dsccommunity/SharePointDsc[SharePointDsc]
 | Documentation  | - https://github.com/dsccommunity/SharePointDsc/tree/master/SharePointDsc/DSCResources/MSFT_SPInstall[SPInstall]
                    - https://github.com/dsccommunity/SharePointDsc/tree/master/SharePointDsc/DSCResources/MSFT_SPInstallLanguagePack[SPInstallLanguagePack]

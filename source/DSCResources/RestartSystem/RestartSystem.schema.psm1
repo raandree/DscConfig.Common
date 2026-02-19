@@ -51,7 +51,7 @@ configuration RestartSystem
 
     if ($ForceReboot -eq $true)
     {
-        $rebootKeyName = 'HKLM:\SOFTWARE\DSC Community\CommonTasks\RebootRequests'
+        $rebootKeyName = 'HKLM:\SOFTWARE\DSC Community\DscConfig.Common\RebootRequests'
         $rebootVarName = 'Reboot_RestartSystem'
 
         Script $rebootVarName

@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: FailoverCluster
+// DscConfig.Common YAML Reference: FailoverCluster
 // ===========================================
 
 :YmlCategory: FailoverCluster
@@ -15,7 +15,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/FailoverCluster
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/FailoverCluster
 | DSC Resource   | - https://github.com/dsccommunity/FailoverClusterDsc[FailoverClusterDsc]
                    - https://github.com/dsccommunity/ActiveDirectoryDsc[ActiveDirectoryDsc]
 | Documentation  | - https://github.com/dsccommunity/FailoverClusterDsc/wiki/Cluster[Cluster]
@@ -219,7 +219,7 @@ The cluster network role can be set to either the value 0, 1 or 3.
 | String
 | The metric number for the cluster network.
 
-If the cluster network metric number is not in desired state it will be changed to match this metric number.	
+If the cluster network metric number is not in desired state it will be changed to match this metric number.
 |
 
 |===

@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: SqlDatabases
+// DscConfig.Common YAML Reference: SqlDatabases
 // ========================================
 
 :YmlCategory: SqlDatabases
@@ -23,11 +23,11 @@ Three recovery models exist: full, simple, and bulk-logged. Read more about reco
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/SqlDatabases
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/SqlDatabases
 | DSC Resource   | https://github.com/dsccommunity/SqlServerDsc[SqlServerDsc]
 | Documentation  | - {ref_sqlserverdsc_wiki}
                    - {ref_sqlserverdsc_sqldatabase}
-                   
+
 |===
 
 
@@ -96,13 +96,13 @@ Three recovery models exist: full, simple, and bulk-logged. Read more about reco
 |
 
 | CompatibilityLevel
-| 
+|
 | String
 | Specifies the version of the SQL Database Compatibility Level to use for the specified database.
 | `Version80, Version90, Version100, Version110, Version120, Version130, Version140, Version150`
 
 | RecoveryModel
-| 
+|
 | String
 | The recovery model for the specified database.
 | `Simple, Full, BulkLogged`

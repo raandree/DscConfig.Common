@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: SqlAGs
+// DscConfig.Common YAML Reference: SqlAGs
 // ==================================
 
 :YmlCategory: SqlAGs
@@ -19,11 +19,11 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/SqlAGs
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/SqlAGs
 | DSC Resource   | https://github.com/dsccommunity/SqlServerDsc[SqlServerDsc]
 | Documentation  | - {ref_sqlserverdsc_wiki}
                    - {ref_sqlserverdsc_sqlag}
-                   
+
 |===
 
 
@@ -101,7 +101,7 @@ When creating a group the default is `None`.
   - *None* (default)
 
 | AvailabilityMode
-| 
+|
 | String
 | Specifies the replica availability mode.
 
@@ -110,7 +110,7 @@ When creating a group the default is `AsynchronousCommit`.
   - SynchronousCommit
 
 | BackupPriority
-| 
+|
 | UInt32
 | Specifies the desired priority of the replicas in performing backups.
 
@@ -120,7 +120,7 @@ When creating a group the default is `50`.
 | Default: `50`
 
 | BasicAvailabilityGroup
-| 
+|
 | Bool
 | Specifies the type of availability group is Basic.
 
@@ -129,7 +129,7 @@ This is only available is SQL Server 2016 and later and is ignored when applied 
   - False
 
 | DatabaseHealthTrigger
-| 
+|
 | Bool
 | Specifies if the option Database Level Health Detection is enabled.
 
@@ -138,7 +138,7 @@ This is only available is SQL Server 2016 and later and is ignored when applied 
   - False
 
 | DtcSupportEnabled
-| 
+|
 | Bool
 | Specifies if the option Database DTC Support is enabled.
 
@@ -148,14 +148,14 @@ This can not be altered once the availability group is created and is ignored if
   - False
 
 | ConnectionModeInPrimaryRole
-| 
+|
 | String
 | Specifies how the availability replica handles connections when in the primary role.
 | - AllowAllConnections
   - AllowReadWriteConnections
 
 | ConnectionModeInSecondaryRole
-| 
+|
 | String
 | Specifies how the availability replica handles connections when in the secondary role.
 | - AllowNoConnections
@@ -163,7 +163,7 @@ This can not be altered once the availability group is created and is ignored if
   - AllowAllConnections
 
 | EndpointHostName
-| 
+|
 | String
 | Specifies the hostname or IP address of the availability group replica endpoint.
 
@@ -171,7 +171,7 @@ When creating a group the default is the instance network name.
 |
 
 | FailureConditionLevel
-| 
+|
 | String
 | Specifies the automatic failover behavior of the availability group.
 | - OnServerDown
@@ -181,7 +181,7 @@ When creating a group the default is the instance network name.
   - OnAnyQualifiedFailureCondition
 
 | FailoverMode
-| 
+|
 | String
 | Specifies the failover mode.
 
@@ -190,7 +190,7 @@ When creating a group the default is `Manual`.
   - *Manual* (default)
 
 | HealthCheckTimeout
-| 
+|
 | UInt32
 | Specifies the length of time, in milliseconds, after which AlwaysOn Availability Groups declare an unresponsive server to be unhealthy.
 
@@ -198,32 +198,32 @@ When creating a group the default is `30000`.
 | Default: `30000`
 
 | ProcessOnlyOnActiveNode
-| 
+|
 | Bool
 | Specifies that the resource will only determine if a change is needed if the target node is the active host of the SQL Server instance.
 | - True
   - False
 
 | EndpointUrl
-| 
+|
 | String
 | Returns the URL of the availability group replica endpoint.
 |
 
 | EndpointPort
-| 
+|
 | UInt32
 | Returns the port the database mirroring endpoint is listening on.
 |
 
 | Version
-| 
+|
 | UInt32
 | Returns the major version of the SQL Server instance.
 |
 
 | IsActiveNode
-| 
+|
 | Bool
 | Returns if the current node is actively hosting the SQL Server instance.
 | - True

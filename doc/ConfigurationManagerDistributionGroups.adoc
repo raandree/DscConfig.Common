@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: ConfigurationManagerDistributionGroups
+// DscConfig.Common YAML Reference: ConfigurationManagerDistributionGroups
 // ==================================================================
 
 :YmlCategory: ConfigurationManagerDistributionGroups
@@ -14,9 +14,9 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/ConfigurationManagerDistributionGroups
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/ConfigurationManagerDistributionGroups
 | DSC Resource   | https://github.com/dsccommunity/ConfigMgrCBDsc[ConfigMgrCBDsc]
-| Documentation  | https://github.com/dsccommunity/ConfigMgrCBDsc#resources[CMDistributionGroup]           
+| Documentation  | https://github.com/dsccommunity/ConfigMgrCBDsc#resources[CMDistributionGroup]
 |===
 
 
@@ -36,7 +36,7 @@
 |
 
 | [[dscyml_configurationmanagerdistributiongroups_distributiongroups, {YmlCategory}/DistributionGroups]]<<dscyml_configurationmanagerdistributiongroups_distributiongroups_details, DistributionGroups>>
-| 
+|
 | Hashtable[]
 | set of distribution groups
 |

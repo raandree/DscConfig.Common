@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: ExchangeConfiguration
+// DscConfig.Common YAML Reference: ExchangeConfiguration
 // =================================================
 
 :YmlCategory: ExchangeConfiguration
@@ -14,7 +14,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/ExchangeConfiguration
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/ExchangeConfiguration
 | DSC Resource   | https://github.com/dsccommunity/ExchangeDsc[ExchangeDsc]
 | Documentation  |
 |===

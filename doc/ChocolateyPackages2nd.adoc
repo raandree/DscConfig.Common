@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: ChocolateyPackages2nd
+// DscConfig.Common YAML Reference: ChocolateyPackages2nd
 // =================================================
 
 :YmlCategory: ChocolateyPackages2nd
@@ -15,15 +15,15 @@ Now you can configure additional configuration steps between installation of two
 
 [IMPORTANT]
 ====
-This DSC resource can only be used if the required parent configuration https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/ChocolateyPackages[ChocolateyPackages] is defined and activated in the YAML files.
+This DSC resource can only be used if the required parent configuration https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/ChocolateyPackages[ChocolateyPackages] is defined and activated in the YAML files.
 
-In the `Configuration` section `ChocolateyPackages` must be placed before `ChocolateyPackages2nd`. 
+In the `Configuration` section `ChocolateyPackages` must be placed before `ChocolateyPackages2nd`.
 ====
 
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/ChocolateyPackages2nd
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/ChocolateyPackages2nd
 | DSC Resource   | https://github.com/chocolatey-community/Chocolatey[Chocolatey]
 | Documentation  | https://github.com/chocolatey-community/Chocolatey/tree/main/source/DscResources/ChocolateyPackage[ChocolateyPackage]
 |===
@@ -44,7 +44,7 @@ In the `Configuration` section `ChocolateyPackages` must be placed before `Choco
 | Force reboot before installation of first Chocolatey package.
 
 Only one reboot after first start of a DSC configuration is supported. +
-To re-enable the system reboot feature the registry key value `RebootBefore_{YmlCategory}` at `HKLM:\SOFTWARE\DSC Community\CommonTasks\RebootRequests` must be deleted.
+To re-enable the system reboot feature the registry key value `RebootBefore_{YmlCategory}` at `HKLM:\SOFTWARE\DSC Community\DscConfig.Common\RebootRequests` must be deleted.
 | - *False* (default)
   - True
 
@@ -128,7 +128,7 @@ All option values shall be provided as strings, so enclose numerical values in '
 
 Only one reboot after first start of a DSC configuration is supported. +
 A Reboot after upgrade of an installed package is currently not supported. +
-To re-enable the system reboot feature the registry key value `RebootAfter_Chocolatey_<Name>` at `HKLM:\SOFTWARE\DSC Community\CommonTasks\RebootRequests` must be deleted.
+To re-enable the system reboot feature the registry key value `RebootAfter_Chocolatey_<Name>` at `HKLM:\SOFTWARE\DSC Community\DscConfig.Common\RebootRequests` must be deleted.
 | - True
   - *False* (default)
 

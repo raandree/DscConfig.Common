@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: HyperVReplica
+// DscConfig.Common YAML Reference: HyperVReplica
 // =========================================
 
 :YmlCategory: HyperVReplica
@@ -21,7 +21,7 @@ Start and control of the replication process is currently *not supported*.
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/HyperVReplica
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/HyperVReplica
 | DSC Resource   | https://learn.microsoft.com/en-us/powershell/module/psdesiredstateconfiguration[PSDesiredStateConfiguration]
 | Documentation  | - https://learn.microsoft.com/en-us/powershell/module/hyper-v/set-vmreplicationserver[Set-VMReplicationServer]
                    - https://learn.microsoft.com/en-us/powershell/module/hyper-v/enable-vmreplication[Enable-VMReplication]

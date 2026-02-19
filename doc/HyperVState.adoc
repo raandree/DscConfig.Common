@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: HyperVState
+// DscConfig.Common YAML Reference: HyperVState
 // =======================================
 
 :YmlCategory: HyperVState
@@ -20,7 +20,7 @@ So you can create all VM definitions at the beginning, install Windows Updates, 
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/HyperVState
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/HyperVState
 | DSC Resource   | https://github.com/dsccommunity/HyperVDsc
 | Documentation  | {ref_HyperVDsc}
 |===

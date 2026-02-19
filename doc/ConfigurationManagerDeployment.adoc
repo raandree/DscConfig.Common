@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: ConfigurationManagerDeployment
+// DscConfig.Common YAML Reference: ConfigurationManagerDeployment
 // ==========================================================
 
 :YmlCategory: ConfigurationManagerDeployment
@@ -14,7 +14,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/ConfigurationManagerDeployment
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/ConfigurationManagerDeployment
 | DSC Resource   | - https://github.com/dsccommunity/ConfigMgrCBDsc[ConfigMgrCBDsc]
                    - https://github.com/dsccommunity/UpdateServicesDsc[UpdateServicesDsc]
 | Documentation  | - https://github.com/dsccommunity/ConfigMgrCBDsc#resources[CMIniFile]

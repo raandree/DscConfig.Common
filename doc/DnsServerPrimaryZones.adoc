@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: DnsServerPrimaryZones
+// DscConfig.Common YAML Reference: DnsServerPrimaryZones
 // =================================================
 
 :YmlCategory: DnsServerPrimaryZones
@@ -15,7 +15,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/DnsServerPrimaryZones
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/DnsServerPrimaryZones
 | DSC Resource   | https://github.com/dsccommunity/DnsServerDsc[DnsServerDsc]
 | Documentation  | https://github.com/dsccommunity/DnsServerDsc/wiki/DnsServerPrimaryZone[DnsServerPrimaryZone]
 |===
@@ -66,7 +66,7 @@
 | String
 | Primary zone dynamic DNS update option.
 | - *None* (default)
-  - NonSecureAndSecure 
+  - NonSecureAndSecure
 
 | Ensure
 |

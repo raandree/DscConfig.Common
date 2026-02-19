@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: WindowsEventForwarding
+// DscConfig.Common YAML Reference: WindowsEventForwarding
 // ==================================================
 
 :YmlCategory: WindowsEventForwarding
@@ -17,7 +17,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/WindowsEventForwarding
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/WindowsEventForwarding
 | DSC Resource   | {ref_xWindowsEventForwarding}
 | Documentation  | https://github.com/dsccommunity/xWindowsEventForwarding#details[xWEFCollector, xWEFSubscription]
 |===
@@ -30,7 +30,7 @@ Creating a subscription can finished with the following warning:
 [source]
 ----
 The subscription is saved successfully, but it can't be activated at this time.
-Use retry-subscription command to retry the subscription. 
+Use retry-subscription command to retry the subscription.
 If subscription is running, you can also use get-subscriptionruntimestatus command to get extended error status.
 Error = 0x3ae8.
 ----
@@ -76,7 +76,7 @@ NodeType `Source` is only supported for `CollectorInitiated` subscriptions.
 |
 | Boolean
 | Checks the prerequistes on the WEF nodes:
-  
+
 Built in account `Network Service` shall be a member of the `Event Log Readers` group
 
 *On a domain controller only the membership test of builtin domain user `Network Service` in domain group `Event Log Readers` is implemented.*
@@ -276,7 +276,7 @@ WindowsEventForwarding:
     - SubscriptionID: TestSub
       Ensure: Present
       SubscriptionType: CollectorInitiated
-      Address: 
+      Address:
         - tester.contoso.com
         - tester.contoso.com
 ----

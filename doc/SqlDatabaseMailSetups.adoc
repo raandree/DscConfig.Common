@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: SqlDatabaseMailSetups
+// DscConfig.Common YAML Reference: SqlDatabaseMailSetups
 // =================================================
 
 :YmlCategory: SqlDatabaseMailSetups
@@ -19,11 +19,11 @@ Database Mail XPs can be enabled using the resource <<dscyml_sqlconfigurations, 
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/SqlDatabaseMailSetups
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/SqlDatabaseMailSetups
 | DSC Resource   | https://github.com/dsccommunity/SqlServerDsc[SqlServerDsc]
 | Documentation  | - https://github.com/dsccommunity/SqlServerDsc/wiki[SqlServerDsc Wiki]
                    - https://github.com/dsccommunity/SqlServerDsc/wiki/SqlDatabaseMail[SqlDatabaseMail]
-                   
+
 |===
 
 
@@ -149,7 +149,7 @@ Default value is the same value assigned to the parameter `EmailAddress`.
 | Specifies the desired state of the Database Mail account.
 
 When set to `Present` the Database Mail account will be created.
-When set to `Absent` the Database Mail account will be removed. 
+When set to `Absent` the Database Mail account will be removed.
 | - *Present* (default)
   - Absent
 

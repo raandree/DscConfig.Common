@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: AddsSiteLinks
+// DscConfig.Common YAML Reference: AddsSiteLinks
 // =========================================
 
 :YmlCategory: AddsSiteLinks
@@ -18,7 +18,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/AddsSiteLinks
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/AddsSiteLinks
 | DSC Resource   | https://github.com/dsccommunity/ActiveDirectoryDsc[ActiveDirectoryDsc]
 | Documentation  | https://github.com/dsccommunity/ActiveDirectoryDsc/wiki/ADReplicationSiteLink[ADReplicationSiteLink]
 |===
@@ -110,7 +110,7 @@
   - *False* (default)
 
 | Ensure
-| 
+|
 | String
 | Specifies if the site link should be present or absent.
 | - *Present* (default)

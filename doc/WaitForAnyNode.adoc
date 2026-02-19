@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: WaitForAnyNode
+// DscConfig.Common YAML Reference: WaitForAnyNode
 // ===========================================
 
 :YmlCategory: WaitForAnyNode
@@ -16,7 +16,7 @@ This resource succeeds if the resource specified by the ResourceName property is
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/WaitForAnyNode
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/WaitForAnyNode
 | DSC Resource   | https://docs.microsoft.com/en-us/powershell/module/psdesiredstateconfiguration[PSDesiredStateConfiguration]
 | Documentation  | https://docs.microsoft.com/en-us/powershell/scripting/dsc/reference/resources/windows/waitforanyresource[WaitForAny]
 |===
@@ -54,7 +54,7 @@ This resource succeeds if the resource specified by the ResourceName property is
 | Required
 | String[]
 | The name of the target nodes the resource must be in the desired state.
-| 
+|
 
 | ResourceName
 | Key

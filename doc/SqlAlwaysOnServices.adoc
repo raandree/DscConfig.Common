@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: SqlAlwaysOnServices
+// DscConfig.Common YAML Reference: SqlAlwaysOnServices
 // ===============================================
 
 :YmlCategory: SqlAlwaysOnServices
@@ -19,11 +19,11 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/SqlAlwaysOnServices
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/SqlAlwaysOnServices
 | DSC Resource   | https://github.com/dsccommunity/SqlServerDsc[SqlServerDsc]
 | Documentation  | - {ref_sqlserverdsc_wiki}
                    - {ref_sqlserverdsc_sqlalwaysonservice}
-                   
+
 |===
 
 
@@ -71,7 +71,7 @@ Default value is the current computer name.
 | Default: `120`
 
 | CompatibilityLevel
-| 
+|
 | String
 | Specifies the version of the SQL Database Compatibility Level to use for the specified database.
 | - Version80
@@ -84,7 +84,7 @@ Default value is the current computer name.
   - Version150
 
 | IsHadrEnabled
-| 
+|
 | Bool
 | Returns the status of AlwaysOn High Availability and Disaster Recovery (HADR).
 | - True

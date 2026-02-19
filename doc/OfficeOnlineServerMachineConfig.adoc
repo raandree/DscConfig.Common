@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: OfficeOnlineServerMachineConfig
+// DscConfig.Common YAML Reference: OfficeOnlineServerMachineConfig
 // ===========================================================
 
 :YmlCategory: OfficeOnlineServerMachineConfig
@@ -14,7 +14,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/OfficeOnlineServerMachineConfig
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/OfficeOnlineServerMachineConfig
 | DSC Resource   | https://github.com/dsccommunity/OfficeOnlineServerDsc[OfficeOnlineServerDsc]
 | Documentation  | https://github.com/dsccommunity/OfficeOnlineServerDsc/wiki/OfficeOnlineServerMachine[OfficeOnlineServerMachine]
 |===

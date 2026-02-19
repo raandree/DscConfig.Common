@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: SqlAGReplicas
+// DscConfig.Common YAML Reference: SqlAGReplicas
 // =========================================
 
 :YmlCategory: SqlAGReplicas
@@ -19,11 +19,11 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/SqlAGReplicas
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/SqlAGReplicas
 | DSC Resource   | https://github.com/dsccommunity/SqlServerDsc[SqlServerDsc]
 | Documentation  | - {ref_sqlserverdsc_wiki}
                    - {ref_sqlserverdsc_sqlagreplica}
-                   
+
 |===
 
 
@@ -95,7 +95,7 @@ Default value is the current computer name.
 |
 
 | PrimaryReplicaServerName
-| 
+|
 | String
 | Hostname of the SQL Server where the primary replica is expected to be active.
 
@@ -116,7 +116,7 @@ If the primary replica is not found here, the resource will attempt to find the 
   - Absent
 
 | AvailabilityMode
-| 
+|
 | String
 | Specifies the replica availability mode.
 
@@ -125,7 +125,7 @@ When creating a group the default is `AsynchronousCommit`.
   - SynchronousCommit
 
 | BackupPriority
-| 
+|
 | UInt32
 | Specifies the desired priority of the replicas in performing backups.
 
@@ -135,14 +135,14 @@ When creating a group the default is `50`.
 | Default: `50`
 
 | ConnectionModeInPrimaryRole
-| 
+|
 | String
 | Specifies how the availability replica handles connections when in the primary role.
 | - AllowAllConnections
   - AllowReadWriteConnections
 
 | ConnectionModeInSecondaryRole
-| 
+|
 | String
 | Specifies how the availability replica handles connections when in the secondary role.
 | - AllowNoConnections
@@ -150,7 +150,7 @@ When creating a group the default is `50`.
   - AllowAllConnections
 
 | EndpointHostName
-| 
+|
 | String
 | Specifies the hostname or IP address of the availability group replica endpoint.
 
@@ -158,47 +158,47 @@ When creating a group the default is the instance network name.
 |
 
 | FailoverMode
-| 
+|
 | String
 | Specifies the failover mode. When creating a group the default is `Manual`.
 | - Automatic
   - Manual
 
 | ReadOnlyRoutingConnectionUrl
-| 
+|
 | String
 | Specifies the fully qualified domain name (FQDN) and port to use when routing to the replica for read only connections.
-| 
+|
 
 | ReadOnlyRoutingList
-| 
+|
 | String[]
 | Specifies an ordered list of replica server names that represent the probe sequence for connection director to use when redirecting read-only connections through this availability replica.
 
 This parameter applies if the availability replica is the current primary replica of the availability group.
-| 
+|
 
 | ProcessOnlyOnActiveNode
-| 
+|
 | Bool
 | Specifies that the resource will only determine if a change is needed if the target node is the active host of the SQL Server instance.
 | - True
   - False
 
 | EndpointUrl
-| 
+|
 | String
 | Returns the URL of the availability group replica endpoint.
 |
 
 | EndpointPort
-| 
+|
 | UInt32
 | Returns the port the database mirroring endpoint is listening on.
 |
 
 | IsActiveNode
-| 
+|
 | Bool
 | Returns if the current node is actively hosting the SQL Server instance.
 | - True

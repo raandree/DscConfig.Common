@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: DnsServerLegacySettings
+// DscConfig.Common YAML Reference: DnsServerLegacySettings
 // ===================================================
 
 :YmlCategory: DnsServerLegacySettings
@@ -15,7 +15,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/DnsServerLegacySettings
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/DnsServerLegacySettings
 | DSC Resource   | https://github.com/dsccommunity/DnsServerDsc[DnsServerDsc]
 | Documentation  | https://github.com/dsccommunity/DnsServerDsc/wiki/DnsServerSettingLegacy[DnsServerSettingLegacy]
 |===
@@ -46,7 +46,7 @@
 | NoForwarderRecursion
 |
 | Boolean
-| `True` if the DNS server does not use recursion when name-resolution through forwarders fails. 	
+| `True` if the DNS server does not use recursion when name-resolution through forwarders fails.
 | - True
   - False
 
@@ -57,7 +57,7 @@
 |
 
 |===
-    
+
 
 .Example
 [source, yaml]

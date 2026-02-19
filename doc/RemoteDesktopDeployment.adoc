@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: RemoteDesktopDeployment
+// DscConfig.Common YAML Reference: RemoteDesktopDeployment
 // ===================================================
 
 :YmlCategory: RemoteDesktopDeployment
@@ -14,7 +14,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/RemoteDesktopDeployment
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/RemoteDesktopDeployment
 | DSC Resource   | https://github.com/dsccommunity/xRemoteDesktopSessionHost[xRemoteDesktopSessionHost]
 | Documentation  | https://github.com/dsccommunity/xRemoteDesktopSessionHost/tree/master/source/DSCResources/MSFT_xRDSessionDeployment[xRDSessionDeployment]
 |===

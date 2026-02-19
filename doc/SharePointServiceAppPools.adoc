@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: SharePointServiceAppPools
+// DscConfig.Common YAML Reference: SharePointServiceAppPools
 // =====================================================
 
 :YmlCategory: SharePointServiceAppPools
@@ -14,10 +14,10 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/SharePointServiceAppPools
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/SharePointServiceAppPools
 | DSC Resource   | https://github.com/dsccommunity/SharePointDsc[SharePointDsc]
 | Documentation  | https://github.com/dsccommunity/SharePointDsc/tree/master/SharePointDsc/DSCResources/MSFT_SPServiceAppPool[SPServiceAppPool]
-                   
+
 |===
 
 

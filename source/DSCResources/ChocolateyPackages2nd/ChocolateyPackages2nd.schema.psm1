@@ -16,7 +16,7 @@ configuration ChocolateyPackages2nd {
 
     if ($ForceRebootBefore -eq $true)
     {
-        $rebootKeyName = 'HKLM:\SOFTWARE\DSC Community\CommonTasks\RebootRequests'
+        $rebootKeyName = 'HKLM:\SOFTWARE\DSC Community\DscConfig.Common\RebootRequests'
         $rebootVarName = 'RebootBefore_ChocolateyPackages2nd'
 
         Script $rebootVarName
@@ -97,7 +97,7 @@ configuration ChocolateyPackages2nd {
 
             if ($forceReboot -eq $true)
             {
-                $rebootKeyName = 'HKLM:\SOFTWARE\DSC Community\CommonTasks\RebootRequests'
+                $rebootKeyName = 'HKLM:\SOFTWARE\DSC Community\DscConfig.Common\RebootRequests'
                 $rebootVarName = "RebootAfter_$executionName"
 
                 Script $rebootVarName

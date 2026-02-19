@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: CertificateImports
+// DscConfig.Common YAML Reference: CertificateImports
 // ==============================================
 
 :YmlCategory: CertificateImports
@@ -14,7 +14,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/CertificateImports
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/CertificateImports
 | DSC Resource   | https://github.com/dsccommunity/CertificateDsc[CertificateDsc]
 | Documentation  | https://github.com/dsccommunity/CertificateDsc/wiki/CertificateImport[CertificateImport],
                    https://github.com/dsccommunity/CertificateDsc/wiki/PfxImport[PfxImport]

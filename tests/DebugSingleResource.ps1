@@ -17,7 +17,7 @@ $dscResourceName = 'HyperV'
 
 configuration "Config_$dscResourceName" {
 
-    Import-DscResource -ModuleName CommonTasks -Name HyperV
+    Import-DscResource -ModuleName DscConfig.Common -Name HyperV
 
     node "localhost_$dscResourceName" {
 

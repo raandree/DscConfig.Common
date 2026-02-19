@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference
+// DscConfig.Common YAML Reference
 // ==========================
 
 // GitHub Flavored Asciidoc (GFA)
@@ -15,7 +15,7 @@ endif::[]
 :ref_utf-8:  https://wikipedia.org/wiki/UTF-8[UTF-8]
 
 
-= CommonTasks YAML Reference
+= DscConfig.Common YAML Reference
 
 ifdef::env-github[]
 [NOTE]
@@ -25,7 +25,7 @@ To create your own documentation use https://asciidoctor.org/[Asciidoctor] or th
 ====
 endif::[]
 
-YAML reference of DSC resources of https://github.com/dsccommunity/CommonTasks[Common Tasks]
+YAML reference of DSC resources of https://github.com/dsccommunity/DscConfig.Common[Common Tasks]
 
 .Links
 

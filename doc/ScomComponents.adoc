@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: ScomComponents
+// DscConfig.Common YAML Reference: ScomComponents
 // ==========================================
 
 :YmlCategory: ScomComponents
@@ -14,10 +14,10 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/ScomComponents
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/ScomComponents
 | DSC Resource   | https://github.com/nyanhp/cScom[cScom]
 | Documentation  | https://github.com/nyanhp/cScom/blob/main/cScom/resources/JHP_ScomComponent.ps1[ScomComponent]
-                   
+
 |===
 
 

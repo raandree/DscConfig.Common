@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: MountImages
+// DscConfig.Common YAML Reference: MountImages
 // =======================================
 
 :YmlCategory: MountImages
@@ -14,7 +14,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/MountImages
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/MountImages
 | DSC Resource   | https://github.com/dsccommunity/StorageDsc[StorageDSC]
 | Documentation  | https://github.com/dsccommunity/StorageDsc/wiki/MountImage[MountImage]
 |===

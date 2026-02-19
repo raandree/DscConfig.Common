@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: SqlScriptQueries
+// DscConfig.Common YAML Reference: SqlScriptQueries
 // ============================================
 
 :YmlCategory: SqlScriptQueries
@@ -20,11 +20,11 @@ Three scripts are required: Get T-SQL script, Set T-SQL script and the Test T-SQ
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/SqlScriptQueries
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/SqlScriptQueries
 | DSC Resource   | https://github.com/dsccommunity/SqlServerDsc[SqlServerDsc]
 | Documentation  | - https://github.com/dsccommunity/SqlServerDsc/wiki[SqlServerDsc Wiki]
                    - https://github.com/dsccommunity/SqlServerDsc/wiki/SqlScriptQuery[SqlScriptQuery]
-                   
+
 |===
 
 

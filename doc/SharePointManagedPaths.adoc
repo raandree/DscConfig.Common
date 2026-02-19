@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: SharePointManagedPaths
+// DscConfig.Common YAML Reference: SharePointManagedPaths
 // ==================================================
 
 :YmlCategory: SharePointManagedPaths
@@ -14,10 +14,10 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/SharePointManagedPaths
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/SharePointManagedPaths
 | DSC Resource   | https://github.com/dsccommunity/SharePointDsc[SharePointDsc]
 | Documentation  | https://github.com/dsccommunity/SharePointDsc/tree/master/SharePointDsc/DSCResources/MSFT_SPManagedPath[SPManagedPath]
-                   
+
 |===
 
 

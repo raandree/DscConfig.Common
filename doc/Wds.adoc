@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: Wds
+// DscConfig.Common YAML Reference: Wds
 // ===============================
 
 :YmlCategory: Wds
@@ -41,7 +41,7 @@ Check these links for more details:
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/Wds
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/Wds
 | DSC Resource   | - {ref_WDSDsc}
                    - https://github.com/dsccommunity/DhcpServerDsc[DhcpServerDsc]
 | Documentation  | - https://github.com/nyanhp/WDSDsc#wdsinitialize[WdsInitialize]

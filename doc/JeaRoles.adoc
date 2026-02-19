@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: JeaRoles
+// DscConfig.Common YAML Reference: JeaRoles
 // ====================================
 
 :YmlCategory: JeaRoles
@@ -14,7 +14,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/JeaRoles
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/JeaRoles
 | DSC Resource   | https://github.com/dsccommunity/JeaDsc[JeaDsc]
 | Documentation  | https://github.com/dsccommunity/JeaDsc/wiki/JeaRoleCapabilities[JeaRoleCapabilities]
 |===

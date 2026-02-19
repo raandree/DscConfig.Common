@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: SharePointSites
+// DscConfig.Common YAML Reference: SharePointSites
 // ===========================================
 
 :YmlCategory: SharePointSites
@@ -14,10 +14,10 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/SharePointSites
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/SharePointSites
 | DSC Resource   | https://github.com/dsccommunity/SharePointDsc[SharePointDsc]
 | Documentation  | https://github.com/dsccommunity/SharePointDsc/tree/master/SharePointDsc/DSCResources/MSFT_SPSite[SPSite]
-                   
+
 |===
 
 
@@ -62,7 +62,7 @@
 [source, yaml]
 ----
 SharePointSites:
-  Sites:    
+  Sites:
     - Name: Contoso Content
       Url: https://content.contoso.com
       OwnerAlias: contoso\sp_setup

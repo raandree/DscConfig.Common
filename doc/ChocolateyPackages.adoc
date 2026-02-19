@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: ChocolateyPackages
+// DscConfig.Common YAML Reference: ChocolateyPackages
 // ==============================================
 
 :YmlCategory: ChocolateyPackages
@@ -14,11 +14,11 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/ChocolateyPackages
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/ChocolateyPackages
 | DSC Resource   | https://github.com/chocolatey-community/Chocolatey[Chocolatey]
 | Documentation  | - https://github.com/chocolatey-community/Chocolatey/tree/main/source/DscResources/ChocolateySoftware[ChocolateySoftware]
                    - https://github.com/chocolatey-community/Chocolatey/tree/main/source/DscResources/ChocolateySource[ChocolateySource]
-                   - https://github.com/chocolatey-community/Chocolatey/tree/main/source/DscResources/ChocolateyPackage[ChocolateyPackage] 
+                   - https://github.com/chocolatey-community/Chocolatey/tree/main/source/DscResources/ChocolateyPackage[ChocolateyPackage]
                    - https://github.com/chocolatey-community/Chocolatey/tree/main/source/DscResources/ChocolateyFeature[ChocolateyFeature]
 |===
 
@@ -56,7 +56,7 @@
 | Force reboot before installation of first Chocolatey package. +
 
 Only one reboot after first start of a DSC configuration is supported. +
-To re-enable the system reboot feature the registry key value `RebootBefore_{YmlCategory}` at `HKLM:\SOFTWARE\DSC Community\CommonTasks\RebootRequests` must be deleted.
+To re-enable the system reboot feature the registry key value `RebootBefore_{YmlCategory}` at `HKLM:\SOFTWARE\DSC Community\DscConfig.Common\RebootRequests` must be deleted.
 | - *False* (default)
   - True
 
@@ -285,7 +285,7 @@ All option values shall be provided as strings, so enclose numerical values in '
 
 Only one reboot after first start of a DSC configuration is supported. +
 A Reboot after upgrade of an installed package is currently not supported. +
-To re-enable the system reboot feature the registry key value `RebootAfter_Chocolatey_<Name>` at `HKLM:\SOFTWARE\DSC Community\CommonTasks\RebootRequests` must be deleted.
+To re-enable the system reboot feature the registry key value `RebootAfter_Chocolatey_<Name>` at `HKLM:\SOFTWARE\DSC Community\DscConfig.Common\RebootRequests` must be deleted.
 | - True
   - *False* (default)
 

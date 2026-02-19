@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: XmlContent
+// DscConfig.Common YAML Reference: XmlContent
 // ======================================
 
 :YmlCategory: XmlContent
@@ -14,7 +14,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/XmlContent
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/XmlContent
 | DSC Resource   | https://github.com/AutomatedLab/XmlContentDsc[XmlContentDsc]
 | Documentation  | XmlFileContentResource
 |===

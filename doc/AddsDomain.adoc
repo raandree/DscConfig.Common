@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: AddsDomain
+// DscConfig.Common YAML Reference: AddsDomain
 // ======================================
 
 :YmlCategory: AddsDomain
@@ -14,7 +14,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/AddsDomain
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/AddsDomain
 | DSC Resource   | https://github.com/dsccommunity/ActiveDirectoryDsc[ActiveDirectoryDsc]
 | Documentation  | - https://github.com/dsccommunity/ActiveDirectoryDsc/wiki/ADDomain[ADDomain]
                    - https://github.com/dsccommunity/ActiveDirectoryDsc/wiki/ADOptionalFeature[ADOptionalFeature]
@@ -103,7 +103,7 @@
 | Force reboot before creating the new AD domain. +
 
 Only one reboot after first start of a DSC configuration is supported. +
-To re-enable the system reboot feature the registry key value `RebootBefore_ADDomain` at `HKLM:\SOFTWARE\DSC Community\CommonTasks\RebootRequests` must be deleted.
+To re-enable the system reboot feature the registry key value `RebootBefore_ADDomain` at `HKLM:\SOFTWARE\DSC Community\DscConfig.Common\RebootRequests` must be deleted.
 | - *False* (default)
   - True
 

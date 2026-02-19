@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: FirewallProfiles
+// DscConfig.Common YAML Reference: FirewallProfiles
 // ============================================
 
 :YmlCategory: FirewallProfiles
@@ -15,7 +15,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/FirewallProfiles
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/FirewallProfiles
 | DSC Resource   | - https://github.com/dsccommunity/xPSDesiredStateConfiguration[xPSDesiredStateConfiguration]
                    - https://github.com/dsccommunity/NetworkingDsc[NetworkingDsc]
 | Documentation  | https://github.com/dsccommunity/NetworkingDsc/wiki/FirewallProfile[FirewallProfiles]
@@ -123,7 +123,7 @@
 | DisabledInterfaceAliases
 |
 | String[]
-| Specifies a list of interfaces on which firewall settings are excluded.	
+| Specifies a list of interfaces on which firewall settings are excluded.
 |
 
 | Enabled
@@ -161,7 +161,7 @@
 | LogFileName
 |
 | String
-| Specifies the path and filename of the file to which Windows Server writes log entries.	
+| Specifies the path and filename of the file to which Windows Server writes log entries.
 |
 
 | LogIgnored
@@ -176,7 +176,7 @@
 |
 | UInt64
 | Specifies the maximum file size of the log, in kilobytes.
-| 1 - 32767	
+| 1 - 32767
 
 | NotifyOnListen
 |

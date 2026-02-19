@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: RemoteDesktopLicensing
+// DscConfig.Common YAML Reference: RemoteDesktopLicensing
 // ===================================================
 
 :YmlCategory: RemoteDesktopLicensing
@@ -14,7 +14,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/RemoteDesktopLicensing
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/RemoteDesktopLicensing
 | DSC Resource   | https://github.com/dsccommunity/xRemoteDesktopSessionHost[xRemoteDesktopSessionHost]
 | Documentation  | - https://github.com/dsccommunity/xRemoteDesktopSessionHost/tree/master/source/DSCResources/MSFT_xRDServer[xRDServer]
                    - https://github.com/dsccommunity/xRemoteDesktopSessionHost/tree/master/source/DSCResources/MSFT_xRDLicenseConfiguration[xRDLicenseConfiguration]

@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: RemoteDesktopCertificates
+// DscConfig.Common YAML Reference: RemoteDesktopCertificates
 // =====================================================
 
 :YmlCategory: RemoteDesktopCertificates
@@ -14,10 +14,10 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/RemoteDesktopCertificates
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/RemoteDesktopCertificates
 | DSC Resource   | https://github.com/dsccommunity/xRemoteDesktopSessionHost[xRemoteDesktopSessionHost]
 | Documentation  | https://github.com/dsccommunity/xRemoteDesktopSessionHost/tree/master/source/DSCResources/MSFT_xRDCertificateConfiguration[xRDCertificateConfiguration]
-                   
+
 |===
 
 

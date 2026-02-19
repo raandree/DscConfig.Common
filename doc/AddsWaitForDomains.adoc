@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: AddsDomainPrincipals
+// DscConfig.Common YAML Reference: AddsDomainPrincipals
 // ================================================
 
 :YmlCategory: AddsWaitForDomains
@@ -17,7 +17,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/AddsWaitForDomains
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/AddsWaitForDomains
 | DSC Resource   | https://github.com/dsccommunity/ActiveDirectoryDsc[ActiveDirectoryDsc]
 | Documentation  | {ref_WaitForADDomain}
 |===

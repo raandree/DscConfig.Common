@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: DiskAccessPaths
+// DscConfig.Common YAML Reference: DiskAccessPaths
 // ===========================================
 
 :YmlCategory: DiskAccessPaths
@@ -14,7 +14,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/DiskAccessPaths
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/DiskAccessPaths
 | DSC Resource   | https://github.com/dsccommunity/StorageDsc[StorageDSC]
 | Documentation  | https://github.com/dsccommunity/StorageDsc/wiki/DiskAccessPath[DiskAccessPath]
 |===

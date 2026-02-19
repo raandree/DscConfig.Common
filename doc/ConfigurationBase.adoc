@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: ConfigurationBase
+// DscConfig.Common YAML Reference: ConfigurationBase
 // =============================================
 
 :YmlCategory: ConfigurationBase
@@ -15,7 +15,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/ConfigurationBase
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/ConfigurationBase
 | DSC Resource   | https://github.com/dsccommunity/xPSDesiredStateConfiguration[xPSDesiredStateConfiguration]
 | Documentation  | https://github.com/dsccommunity/xPSDesiredStateConfiguration#resources[xPSDesiredStateConfiguration]
 |===

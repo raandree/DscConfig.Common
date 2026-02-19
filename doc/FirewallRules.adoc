@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: FirewallRules
+// DscConfig.Common YAML Reference: FirewallRules
 // =========================================
 
 :YmlCategory: FirewallRules
@@ -15,7 +15,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/FirewallRules
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/FirewallRules
 | DSC Resource   | - https://github.com/dsccommunity/xPSDesiredStateConfiguration[xPSDesiredStateConfiguration]
                    - https://github.com/dsccommunity/NetworkingDsc[NetworkingDsc]
 | Documentation  | https://github.com/dsccommunity/NetworkingDsc/wiki/Firewall[Firewall]
@@ -57,13 +57,13 @@
 | DisplayName
 |
 | String
-| Localized, user-facing name of the Firewall Rule being created.	
+| Localized, user-facing name of the Firewall Rule being created.
 |
 
 | Group
 |
 | String
-| Name of the Firewall Group where we want to put the Firewall Rule.	
+| Name of the Firewall Group where we want to put the Firewall Rule.
 |
 
 | Ensure
@@ -89,7 +89,7 @@
   - Block
 
 | Profile
-| 
+|
 | String[]
 | Specifies one or more profiles to which the rule is assigned.
 |
@@ -106,13 +106,13 @@
 | String[]
 | Specific Port used for filter.
 
-Specified by port number, range, or keyword	
+Specified by port number, range, or keyword
 |
 
 | LocalPort
 |
 | String[]
-| Local Port used for the filter.	
+| Local Port used for the filter.
 |
 
 | Protocol
@@ -120,26 +120,26 @@ Specified by port number, range, or keyword
 | String
 | Specific Protocol for filter.
 
-Specified by name, number, or range.	
+Specified by name, number, or range.
 |
 
 | Description
 |
 | String
-| Documentation for the Rule.	
+| Documentation for the Rule.
 |
 
 | Program
 |
 | String
-| Path and file name of the program for which the rule is applied.	
+| Path and file name of the program for which the rule is applied.
 |
 
 | Service
 |
 | String
 | Specifies the short name of a Windows service to which the firewall rule applies.
-|	
+|
 
 | Authentication
 |
@@ -160,11 +160,11 @@ Specified by name, number, or range.
 | InterfaceAlias
 |
 | String[]
-| Specifies the alias of the interface that applies to the traffic.	
+| Specifies the alias of the interface that applies to the traffic.
 |
 
 | InterfaceType
-| 
+|
 | String
 | Specifies that only network connections made through the indicated interface types are subject to the requirements of this rule.
 | - Any
@@ -175,43 +175,43 @@ Specified by name, number, or range.
 | LocalAddress
 |
 | String[]
-| Specifies that network packets with matching IP addresses match this rule.	
+| Specifies that network packets with matching IP addresses match this rule.
 |
 
 | LocalUser
 |
 | String
-| Specifies the principals to which network traffic this firewall rule applies.	
+| Specifies the principals to which network traffic this firewall rule applies.
 |
 
 | Package
 |
 | String
-| Specifies the Windows Store application to which the firewall rule applies.	
+| Specifies the Windows Store application to which the firewall rule applies.
 |
 
 | Platform
 |
 | String[]
-| Specifies which version of Windows the associated rule applies.	
+| Specifies which version of Windows the associated rule applies.
 |
 
 | RemoteAddress
 |
 | String[]
-| Specifies that network packets with matching IP addresses match this rule.	
+| Specifies that network packets with matching IP addresses match this rule.
 |
 
 | RemoteMachine
 |
 | String
-| Specifies that matching IPsec rules of the indicated computer accounts are created.	
+| Specifies that matching IPsec rules of the indicated computer accounts are created.
 |
 
 | RemoteUser
 |
 | String
-| Specifies that matching IPsec rules of the indicated user accounts are created.	
+| Specifies that matching IPsec rules of the indicated user accounts are created.
 |
 
 | DynamicTransport
@@ -226,7 +226,7 @@ Specified by name, number, or range.
   - WifiDirectDevices
 
 | EdgeTraversalPolicy
-| 
+|
 | String
 | Specifies that matching firewall rules of the indicated edge traversal policy are created.
 | - Block
@@ -237,7 +237,7 @@ Specified by name, number, or range.
 | IcmpType
 |
 | String[]
-| Specifies the ICMP type codes.	
+| Specifies the ICMP type codes.
 |
 
 | LocalOnlyMapping
@@ -246,11 +246,11 @@ Specified by name, number, or range.
 |	Indicates that matching firewall rules of the indicated value are created.
 | - True
   - False
-	
+
 | LooseSourceMapping
 |
 | Boolean
-| Indicates that matching firewall rules of the indicated value are created.	
+| Indicates that matching firewall rules of the indicated value are created.
 | - True
   - False
 
@@ -294,7 +294,7 @@ FirewallRules:
         - Domain
         - Private
       Direction:   OutBound
-      RemotePort:  
+      RemotePort:
         - 8080
         - 8081
       LocalPort:

@@ -1,4 +1,4 @@
-﻿// CommonTasks YAML Reference: ScheduledTasks
+﻿// DscConfig.Common YAML Reference: ScheduledTasks
 // ==========================================
 
 :YmlCategory: ScheduledTasks
@@ -14,7 +14,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/ScheduledTasks
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/ScheduledTasks
 | DSC Resource   | https://github.com/dsccommunity/ComputerManagementDsc[ComputerManagementDsc]
 | Documentation  | https://github.com/dsccommunity/ComputerManagementDsc/wiki/ScheduledTask[ScheduledTask]
 |===
@@ -37,7 +37,7 @@ DSC configurations containing this resource may be compiled on Windows Server 20
 | Allowed Values
 
 | [[dscyml_scheduledtasks_tasks, {YmlCategory}/Tasks]]<<dscyml_scheduledtasks_tasks_details, Tasks>>
-| 
+|
 | hashtable[]
 | Scheduled Tasks
 |
@@ -111,7 +111,7 @@ DSC configurations containing this resource may be compiled on Windows Server 20
 | StartTime
 |
 | DateTime
-| The time of day this task should start at - defaults to 12:00 AM. 
+| The time of day this task should start at - defaults to 12:00 AM.
   Not valid for AtLogon and AtStartup tasks.
 |
 
@@ -134,7 +134,7 @@ DSC configurations containing this resource may be compiled on Windows Server 20
 | Enable
 |
 | Boolean
-| True if the task should be enabled, false if it should be disabled.	
+| True if the task should be enabled, false if it should be disabled.
 | - *True* (default)
   - False
 
@@ -168,7 +168,7 @@ DSC configurations containing this resource may be compiled on Windows Server 20
 | UInt32
 | Specifies the interval between the days in the schedule.
   An interval of 1 produces a daily schedule. An interval of 2 produces an every-other day schedule.
-|	
+|
 
 | RandomDelay
 |
@@ -201,7 +201,7 @@ DSC configurations containing this resource may be compiled on Windows Server 20
 |
 | String
 | Specifies the identifier of the user for a trigger that starts a task when a user logs on.
-|	
+|
 
 | DisallowDemandStart
 |
@@ -230,28 +230,28 @@ DSC configurations containing this resource may be compiled on Windows Server 20
 | AllowStartIfOnBatteries
 |
 | Boolean
-| Indicates whether the task should start if the machine is on batteries or not.	
+| Indicates whether the task should start if the machine is on batteries or not.
 | - True
   - *False* (default)
 
 | Hidden
 |
 | Boolean
-| Indicates that the task is hidden in the Task Scheduler UI.	
+| Indicates that the task is hidden in the Task Scheduler UI.
 | - True
   - False
 
 | RunOnlyIfIdle
 |
 | Boolean
-| Indicates that Task Scheduler runs the task only when the computer is idle.	
+| Indicates that Task Scheduler runs the task only when the computer is idle.
 | - True
   - False
 
 | IdleWaitTimeout
 |
 | String
-| Specifies the amount of time that Task Scheduler waits for an idle condition to occur.	
+| Specifies the amount of time that Task Scheduler waits for an idle condition to occur.
 | - True
   - False
 
@@ -329,15 +329,15 @@ DSC configurations containing this resource may be compiled on Windows Server 20
 | UInt32
 | Specifies the priority level of the task.
   Priority must be an integer from 0 (highest priority) to 10 (lowest priority).
-  The default value is 7. 
-  Priority levels 7 and 8 are used for background tasks. 
+  The default value is 7.
+  Priority levels 7 and 8 are used for background tasks.
   Priority levels 4, 5, and 6 are used for interactive tasks.
 | Default: 7
 
 | RestartCount
 |
 | UInt32
-| Specifies the number of times that Task Scheduler attempts to restart the task.	
+| Specifies the number of times that Task Scheduler attempts to restart the task.
 |
 
 | RestartInterval

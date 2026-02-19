@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: PowerShellRepositories
+// DscConfig.Common YAML Reference: PowerShellRepositories
 // ==================================================
 
 :YmlCategory: PowerShellRepositories
@@ -14,7 +14,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/PowerShellRepositories
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/PowerShellRepositories
 | DSC Resource   | https://github.com/PowerShell/PowerShellGetv2[PowerShellGet]
 | Documentation  | https://github.com/PowerShell/PowerShellGetv2/tree/master/DSC/DscResources/MSFT_PSRepository[PSRepository]
 |===

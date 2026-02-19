@@ -116,7 +116,7 @@ configuration UpdateServices
         # make a reboot before WSUS setup
         if ((-not [string]::IsNullOrWhiteSpace($Server.ForceRebootBefore)) -and ($Server.ForceRebootBefore -eq 'True'))
         {
-            $rebootKeyName = 'HKLM:\SOFTWARE\DSC Community\CommonTasks\RebootRequests'
+            $rebootKeyName = 'HKLM:\SOFTWARE\DSC Community\DscConfig.Common\RebootRequests'
             $rebootVarName = 'RebootBefore_UpdateServices_Server'
 
             Script $rebootVarName

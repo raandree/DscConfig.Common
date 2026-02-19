@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: ScomSettings
+// DscConfig.Common YAML Reference: ScomSettings
 // ========================================
 
 :YmlCategory: ScomSettings
@@ -14,10 +14,10 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/ScomSettings
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/ScomSettings
 | DSC Resource   | https://github.com/nyanhp/cScom[cScom]
 | Documentation  |
-                   
+
 |===
 
 

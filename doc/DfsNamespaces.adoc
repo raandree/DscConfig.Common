@@ -1,4 +1,4 @@
-// CommonTasks YAML Reference: DfsNamespaces
+// DscConfig.Common YAML Reference: DfsNamespaces
 // =========================================
 
 :YmlCategory: DfsNamespaces
@@ -14,7 +14,7 @@
 
 [cols="1,3a" options="autowidth" caption=]
 |===
-| Source         | https://github.com/dsccommunity/CommonTasks/tree/main/source/DSCResources/DfsNamespaces
+| Source         | https://github.com/dsccommunity/DscConfig.Common/tree/main/source/DSCResources/DfsNamespaces
 | DSC Resource   | https://github.com/dsccommunity/DFSDsc[DFSDsc]
 | Documentation  | - https://github.com/dsccommunity/DFSDsc/wiki/DFSNamespaceServerConfiguration[DFSNamespaceServerConfiguration]
                    - https://github.com/dsccommunity/DFSDsc/wiki/DFSNamespaceRoot[DFSNamespaceRoot]
